@@ -11,3 +11,7 @@
 ![Regular Kerning](https://github.com/tomgibara/ezo/wiki/images/ezo_kerning_regular.png)
 
 ![Bold Kerning](https://github.com/tomgibara/ezo/wiki/images/ezo_kerning_bold.png)
+
+![Italic Kerning](https://github.com/tomgibara/ezo/wiki/images/ezo_kerning_italic.png)
+
+![Bold Italic Kerning](https://github.com/tomgibara/ezo/wiki/images/ezo_kerning_bold_italic.png)
